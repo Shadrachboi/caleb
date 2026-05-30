@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Caleb | Kid Programmer</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div id="stars-canvas"></div>
+
+  <nav>
+    <div class="logo">&lt;Caleb /&gt;</div>
+    <ul class="nav-links">
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger">&#9776;</button>
+  </nav>
+
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-badge">&#128187; Kid Programmer</div>
+      <h1 class="hero-title">Hi, I'm <span class="highlight">Caleb</span></h1>
+      <p class="hero-subtitle"><span id="typed-text"></span><span class="cursor">|</span></p>
+      <p class="hero-desc">I build cool things with code and I'm just getting started!</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn-primary">See My Work</a>
+        <a href="#contact" class="btn-secondary">Say Hello</a>
+      </div>
+    </div>
+    <div class="hero-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+      <div class="shape shape-4"></div>
+      <div class="shape shape-5"></div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll down</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <section class="about reveal" id="about">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="divider"><span></span></div>
+      <div class="about-content">
+        <div class="about-avatar reveal-left">
+          <div class="avatar-wrapper">
+            <div class="avatar-ring"></div>
+            <div class="avatar-placeholder">C</div>
+          </div>
+          <div class="avatar-dots">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+        <div class="about-text reveal-right">
+          <p>Hey there! I'm <strong>Caleb</strong>, a young programmer who loves technology and building things on the web. I'm on a mission to learn how to code and create amazing projects that people can use and enjoy.</p>
+          <p>When I'm not coding, you'll find me learning new tech, playing games, or dreaming up my next big project. This portfolio is where I share everything I'm learning and building!</p>
+          <div class="fun-fact">
+            <span class="fun-fact-icon">&#9889;</span>
+            <div>
+              <strong>Fun fact:</strong> I'm just getting started, but I have <span class="gradient-text">BIG plans</span>!
+            </div>
+          </div>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-number" data-count="10">0</span>
+              <span class="stat-label">Projects Started</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-count="3">0</span>
+              <span class="stat-label">Languages</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-count="100">0</span>
+              <span class="stat-label">% Determination</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="skills reveal" id="skills">
+    <div class="container">
+      <h2 class="section-title">My Skills</h2>
+      <div class="divider"><span></span></div>
+      <p class="section-subtitle">Things I'm learning and getting better at every day</p>
+      <div class="skills-grid">
+        <div class="skill-card reveal-card">
+          <div class="skill-icon-wrap">
+            <div class="skill-icon">&#x1F4BB;</div>
+          </div>
+          <h3>HTML</h3>
+          <p>Structure of the web</p>
+          <div class="skill-bar">
+            <div class="skill-fill html" data-level="75%"></div>
+          </div>
+          <span class="skill-percent">75%</span>
+        </div>
+        <div class="skill-card reveal-card">
+          <div class="skill-icon-wrap">
+            <div class="skill-icon">&#x1F3A8;</div>
+          </div>
+          <h3>CSS</h3>
+          <p>Making things beautiful</p>
+          <div class="skill-bar">
+            <div class="skill-fill css" data-level="65%"></div>
+          </div>
+          <span class="skill-percent">65%</span>
+        </div>
+        <div class="skill-card reveal-card">
+          <div class="skill-icon-wrap">
+            <div class="skill-icon">&#x2699;&#xFE0F;</div>
+          </div>
+          <h3>JavaScript</h3>
+          <p>Adding interactivity</p>
+          <div class="skill-bar">
+            <div class="skill-fill javascript" data-level="45%"></div>
+          </div>
+          <span class="skill-percent">45%</span>
+        </div>
+        <div class="skill-card reveal-card">
+          <div class="skill-icon-wrap">
+            <div class="skill-icon">&#x1F40D;</div>
+          </div>
+          <h3>Python</h3>
+          <p>Logic and games</p>
+          <div class="skill-bar">
+            <div class="skill-fill python" data-level="35%"></div>
+          </div>
+          <span class="skill-percent">35%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects reveal" id="projects">
+    <div class="container">
+      <h2 class="section-title">My Projects</h2>
+      <div class="divider"><span></span></div>
+      <p class="section-subtitle">Things I've built while learning to code</p>
+      <div class="projects-grid">
+        <div class="project-card reveal-card tilt-card">
+          <div class="project-image">
+            <div class="project-img-bg img-1">
+              <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="100" cy="100" r="80" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="2"/>
+                <circle cx="100" cy="100" r="50" fill="none" stroke="rgba(79,172,254,0.3)" stroke-width="2"/>
+                <circle cx="100" cy="100" r="20" fill="rgba(79,172,254,0.4)"/>
+                <line x1="100" y1="20" x2="100" y2="180" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+                <line x1="20" y1="100" x2="180" y2="100" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+                <circle cx="140" cy="60" r="5" fill="rgba(240,147,251,0.6)"/>
+                <circle cx="60" cy="140" r="4" fill="rgba(67,233,123,0.6)"/>
+              </svg>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>My First Website</h3>
+            <p>A simple website I built while learning HTML and CSS. It taught me the basics of building web pages from scratch.</p>
+            <div class="project-tags">
+              <span class="tag html-tag">HTML</span>
+              <span class="tag css-tag">CSS</span>
+            </div>
+            <a href="#" class="project-link">View Project &rarr;</a>
+          </div>
+        </div>
+        <div class="project-card reveal-card tilt-card">
+          <div class="project-image">
+            <div class="project-img-bg img-2">
+              <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <rect x="40" y="40" width="120" height="120" rx="15" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="2"/>
+                <text x="100" y="85" text-anchor="middle" fill="rgba(245,87,108,0.4)" font-size="40" font-weight="bold">?</text>
+                <text x="100" y="130" text-anchor="middle" fill="rgba(245,87,108,0.4)" font-size="30" font-weight="bold">5</text>
+                <circle cx="55" cy="55" r="4" fill="rgba(240,147,251,0.6)"/>
+                <circle cx="145" cy="145" r="4" fill="rgba(79,172,254,0.6)"/>
+              </svg>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Number Guessing Game</h3>
+            <p>A fun JavaScript game where you try to guess a random number. Built to practice JavaScript logic and DOM manipulation.</p>
+            <div class="project-tags">
+              <span class="tag html-tag">HTML</span>
+              <span class="tag css-tag">CSS</span>
+              <span class="tag js-tag">JavaScript</span>
+            </div>
+            <a href="#" class="project-link">Play Game &rarr;</a>
+          </div>
+        </div>
+        <div class="project-card reveal-card tilt-card">
+          <div class="project-image">
+            <div class="project-img-bg img-3">
+              <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <path d="M100 30 L170 80 L170 150 L100 180 L30 150 L30 80 Z" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="2"/>
+                <text x="100" y="115" text-anchor="middle" fill="rgba(67,233,123,0.5)" font-size="50">&#x1F680;</text>
+                <circle cx="70" cy="70" r="4" fill="rgba(79,172,254,0.6)"/>
+                <circle cx="130" cy="130" r="4" fill="rgba(240,147,251,0.6)"/>
+                <circle cx="130" cy="70" r="3" fill="rgba(67,233,123,0.6)"/>
+              </svg>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>More Coming Soon!</h3>
+            <p>I'm working on new projects all the time. Check back later to see what I've built next. Big things are on the way!</p>
+            <div class="project-tags">
+              <span class="tag coming-tag">In Progress</span>
+            </div>
+            <a href="#" class="project-link">Stay Tuned &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact reveal" id="contact">
+    <div class="container">
+      <h2 class="section-title">Contact Me</h2>
+      <div class="divider"><span></span></div>
+      <p class="section-subtitle">Want to say hi? I'd love to hear from you!</p>
+      <div class="contact-content">
+        <form id="contact-form" class="reveal-left">
+          <div class="input-group">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <label for="name">Your Name</label>
+          </div>
+          <div class="input-group">
+            <input type="email" id="email" placeholder="Your Email" required>
+            <label for="email">Your Email</label>
+          </div>
+          <div class="input-group">
+            <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+            <label for="message">Your Message</label>
+          </div>
+          <button type="submit" class="btn-primary">
+            <span class="btn-text">Send Message</span>
+            <span class="btn-icon">&#10148;</span>
+          </button>
+        </form>
+        <div class="contact-info reveal-right">
+          <div class="contact-card">
+            <div class="contact-card-icon">&#x1F4E7;</div>
+            <h3>Email</h3>
+            <p>caleb@example.com</p>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-icon">&#x1F4F1;</div>
+            <h3>Social</h3>
+            <div class="social-links">
+              <a href="#" class="social-link" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+              <a href="#" class="social-link" title="Twitter">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              </a>
+              <a href="#" class="social-link" title="Instagram">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">&lt;Caleb /&gt;</div>
+        <p>&copy; 2026 Caleb. Made with <span class="heart">&#10084;</span> and lots of code</p>
+        <a href="#hero" class="back-to-top" id="backToTop">&#8593;</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="sparkle-container"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
